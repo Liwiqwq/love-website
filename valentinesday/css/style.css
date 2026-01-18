@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    background: #ffd6e8;
+    font-family: 'Dancing Script', cursive;
+    overflow-x: hidden;   /* kein seitliches Scrollen */
+    overflow-y: auto;     /* VERTIKALES Scrollen erlaubt */
+}
+
+.hearts span {
+    position: fixed;
+    bottom: -20px;
+    font-size: 24px;
+    animation: rise 8s linear infinite;
+}
+
+@keyframes rise {
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-100vh);
+        opacity: 0;
+    }
+}
+/* 🌸 Startseite */
+.start {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.us-gif {
+    width: 200px;
+    border-radius: 20px;
+}
+
+.us-text {
+    color: red;
+    font-size: 32px;
+    margin: 10px 0;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 20px;
+    background: #ff5c8a;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* 💌 Brief */
+.letter {
+    min-height: 100vh;
+    padding: 40px;
+    box-sizing: border-box;
+    text-align: center;
+    color: darkred;
+    background: #fff0f6;
+}
+
+.letter h1 {
+    font-size: 48px;
+}
+
+.letter p {
+    font-size: 26px;
+}
+
+.playlist {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 24px;
+    color: red;
+    text-decoration: none;
+}
+.stop-text {
+    color: darkred;
+    font-size: 28px;
+    margin-bottom: 15px;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+.us-photo {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 20px;
+    margin: 25px auto;
+    display: block;
+    box-shadow: 0 10px 20px rgba(255, 0, 100, 0.3);
+}
